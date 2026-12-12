@@ -31,6 +31,12 @@ pytest -m "crud and not bug"    # choose tests by marker
 pytest --html=reports/report.html --self-contained-html   # with an HTML report
 ```
 
+On Windows, if PowerShell blocks `activate` ("running scripts is disabled on this system"), skip it and run the virtual environment's Python directly:
+
+```powershell
+.venv\Scripts\python -m pytest
+```
+
 To run against another environment: `BASE_URL=https://my-staging-url pytest`
 
 ---
